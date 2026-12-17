@@ -1,0 +1,445 @@
+.plane,
+.portal,
+.opening,
+.leaf,
+.plane img,
+.night-layers,
+.hits,
+.plan,
+.plan-sheet,
+.plan-drawing,
+.plan-paper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.plane {
+  width: 1672px;
+  height: 941px;
+  transform-origin: top left;
+}
+.world:before {
+  content: "";
+  position: absolute;
+  inset: -100% 0 100%;
+  background: linear-gradient(#729ed2, #8db3df 61%, #8db3df);
+  transition: opacity 1s;
+}
+.viewport .sky-extension {
+  top: -360px;
+  height: 450px;
+}
+.night-layers:before {
+  content: "";
+  position: absolute;
+  inset: -100% 0 100%;
+  background: #090f22;
+}
+.night-layers,
+.night-fade,
+.night-light,
+.drawing {
+  opacity: 0;
+  transition: opacity 1.15s ease;
+}
+.lights-on :is(.night-layers, .night-fade, .night-light),
+.is-plan .drawing {
+  opacity: 1;
+}
+.night-light {
+  transition-duration: 0.48s;
+}
+.lights-on .light-0 {
+  transition-delay: 0.38s;
+}
+.lights-on .light-1 {
+  transition-delay: 0.63s;
+}
+.lights-on .light-2 {
+  transition-delay: 0.88s;
+}
+.lights-on .light-3 {
+  transition-delay: 1.13s;
+}
+/* Taper spill below the two sills. Retain some of the dusk image behind upper glass. */
+.light-1 {
+  mask-image: linear-gradient(
+    #0009,
+    #000b 19%,
+    #000 26%,
+    #000d 34%,
+    #000 42% 57%,
+    transparent 59%,
+    #0005 64%,
+    #0007 71%,
+    transparent
+  );
+}
+.light-2 {
+  mask-image: linear-gradient(
+    #000a,
+    #000e 25%,
+    #000 43% 75%,
+    transparent 78%,
+    #0006 84%,
+    transparent
+  );
+}
+.opening {
+  visibility: hidden;
+  overflow: hidden;
+  perspective: 480px;
+}
+.opening img {
+  object-fit: cover;
+}
+.leaf {
+  transform-origin: 0 50%;
+  background: #152020;
+}
+.portal {
+  overflow: hidden;
+  visibility: hidden;
+}
+.hits {
+  fill: transparent;
+  z-index: 3;
+}
+.viewport[data-active="house"] .outside path,
+.viewport[data-active="interior"] .inside path {
+  pointer-events: fill;
+  cursor: pointer;
+}
+.pin {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+}
+.pin i {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 29px;
+  height: 29px;
+  border: 1.5px solid white;
+  color: white;
+  background: var(--accent);
+  border-radius: 100%;
+  box-shadow:
+    0 1px 5px #0005,
+    0 0 0 5px #ffffff42;
+  transition: transform 0.18s;
+}
+.pin span {
+  position: absolute;
+  bottom: 40px;
+  left: 35px;
+  background: var(--paper);
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 1px 6px #0002;
+  padding: 8px 13px;
+  border-bottom: 2px solid var(--accent);
+}
+.pin span:before {
+  content: "";
+  width: 14px;
+  height: 2px;
+  background: white;
+  position: absolute;
+  bottom: -2px;
+  left: -14px;
+  transform-origin: right;
+  transform: rotate(-45deg);
+}
+.pin[data-pin="terrace"] span {
+  left: auto;
+  right: 35px;
+}
+.pin[data-pin="terrace"] span:before {
+  left: 100%;
+  transform-origin: left;
+  transform: rotate(45deg);
+}
+.pin:hover i,
+.pin:focus-visible i,
+.pin[data-selected="true"] i {
+  background: var(--ink);
+  transform: scale(1.13);
+}
+.viewport:not([data-crossing])[data-active="house"] .pin.outside:not([hidden]),
+.viewport:not([data-crossing])[data-active="interior"] .pin.inside:not([hidden]) {
+  display: flex;
+}
+.viewport[data-crossing] .hits path {
+  pointer-events: none;
+}
+.plan {
+  --paper: #f4f2eb;
+  --blue: #12547a;
+}
+.plan.with-sky {
+  top: -941px;
+  height: 1882px;
+}
+.plan-sheet {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1s cubic-bezier(0.58, 0.04, 0.22, 1);
+}
+.is-plan .plan-sheet {
+  clip-path: inset(0 0 0 0);
+}
+.plan-paper {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(#20537812 1px, transparent 1px),
+    linear-gradient(90deg, #20537812 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+.plane .plan-ghost,
+.plan-drawing {
+  top: auto;
+  bottom: 0;
+  height: 941px;
+}
+.plan-ghost {
+  opacity: 0.83;
+}
+.plan-drawing {
+  overflow: visible;
+  fill: none;
+  stroke: #233746;
+  stroke-width: 1.7;
+}
+.t2 {
+  stroke-width: 0.92;
+}
+.t3 {
+  stroke-dasharray: 7 6;
+  stroke: var(--blue);
+  opacity: 0.64;
+  stroke-width: 1;
+}
+.has-focus .pg:not(.focus) {
+  opacity: 0.42;
+}
+.pg.focus {
+  stroke: var(--blue);
+  stroke-width: 2.8;
+}
+.pg.t2.focus {
+  stroke-width: 1.4;
+}
+.plan-label {
+  font: 14px var(--mono);
+  letter-spacing: 0.1em;
+  fill: var(--blue);
+  paint-order: stroke;
+  stroke-width: 5;
+  stroke: var(--paper);
+  text-anchor: middle;
+}
+.is-plan .blueprint {
+  visibility: hidden;
+}
+@media (max-width: 1024px), (max-height: 600px) {
+  .pin span,
+  .plan-label:not(.focus) {
+    display: none;
+  }
+  .pin i {
+    width: 24px;
+    height: 24px;
+    box-shadow:
+      0 1px 4px #0007,
+      0 0 0 3px #ffffff55;
+  }
+  .plan-drawing {
+    stroke-width: 3;
+  }
+  .t2 {
+    stroke-width: 1.8;
+  }
+  .pg.focus {
+    stroke-width: 4;
+  }
+  .pg.t2.focus {
+    stroke-width: 2.3;
+  }
+  .plan-label {
+    font-size: 23px;
+  }
+}
+@media (max-width: 450px) {
+  .plan-label {
+    font-size: 28px;
+  }
+}
+[data-hidden] * {
+  animation-play-state: paused !important;
+}
+@keyframes detail-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.blueprint {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  fill: none;
+  z-index: 2;
+}
+.bp-halo,
+.bp-line {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: bp-trace 560ms cubic-bezier(0.6, 0, 0.2, 1) var(--d, 0ms) forwards;
+}
+.bp-halo {
+  stroke: var(--ink);
+  stroke-opacity: 0.4;
+  stroke-width: calc(var(--u, 1.15) * 4px);
+}
+.bp-line {
+  stroke: #fff;
+  stroke-width: calc(var(--u, 1.15) * 1.6px);
+}
+.bp-line.secondary {
+  stroke-width: calc(var(--u, 1.15) * 0.9px);
+}
+.bp-halo.secondary {
+  stroke-width: calc(var(--u, 1.15) * 2.4px);
+  stroke-opacity: 0.25;
+}
+.bp-line.secondary,
+.bp-halo.secondary {
+  animation-duration: 340ms;
+}
+.bp-guide {
+  stroke: #fff;
+  stroke-width: calc(var(--u, 1.15) * 1px);
+  stroke-dasharray: calc(var(--u, 1.15) * 6px) calc(var(--u, 1.15) * 5px);
+  filter: none;
+  animation: detail-in 300ms ease 600ms both;
+}
+.bp-mark {
+  stroke: #fff;
+  stroke-width: calc(var(--u, 1.15) * 1px);
+  animation: detail-in 220ms ease var(--d) both;
+}
+.bp-mark circle {
+  fill: var(--ink);
+}
+.bp-hatch-line {
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-opacity: 0.5;
+}
+.bp-grid-line {
+  stroke: #fff;
+  stroke-width: 0.8;
+  stroke-opacity: 0.28;
+  fill: none;
+}
+.bp-hatch {
+  animation: detail-in 400ms ease 650ms both;
+}
+.bp-wash {
+  fill: var(--ink);
+  fill-opacity: 0.2;
+}
+.bp-xray {
+  animation: xray 3200ms ease 300ms both;
+}
+.bp-preview .bp-halo,
+.bp-preview .bp-line {
+  --d: 0ms !important;
+  animation-duration: 320ms;
+}
+.bp-preview {
+  opacity: 0.85;
+}
+@keyframes bp-trace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes xray {
+  0% {
+    opacity: 0;
+  }
+  18%,
+  62% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.bp-scan {
+  animation: sweep 1.3s 0.5s both;
+}
+@keyframes sweep {
+  to {
+    transform: translateX(1950px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    transition: none !important;
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+  }
+  .bp-scan {
+    display: none;
+  }
+}
+.reflections {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: soft-light;
+  mask-image: linear-gradient(transparent 43%, #000 46%, #0009 53%, transparent 60%);
+}
+.lights-on .reflections {
+  opacity: 0.68;
+}
+.with-sky .plan-ghost {
+  mask-image: linear-gradient(transparent, #000 13%);
+}
+/* Fit the whole facade in server HTML before the measured projection takes over. */
+.viewport:not([data-active]) .world {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1672/941;
+  top: auto;
+}
+.viewport:not([data-active]) .sky-extension {
+  top: -38.26%;
+  height: 47.82%;
+}
+@media (max-width: 1024px), (max-height: 600px) {
+  .blueprint {
+    --u: 2.4;
+  }
+}
