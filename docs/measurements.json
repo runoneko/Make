@@ -1,0 +1,369 @@
+{
+  "sizes": [
+    {
+      "name": "Editorial-UzBVT3bh.js",
+      "bytes": 3710,
+      "gzip": 1470
+    },
+    {
+      "name": "archivo-latin-wght-normal-E0tuGl4L.woff2",
+      "bytes": 34928,
+      "gzip": 34961
+    },
+    {
+      "name": "ehitustood-B2c2nEr5.js",
+      "bytes": 75,
+      "gzip": 90
+    },
+    {
+      "name": "ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+      "bytes": 14648,
+      "gzip": 14671
+    },
+    {
+      "name": "index-D0t94hg0.js",
+      "bytes": 387276,
+      "gzip": 126210
+    },
+    {
+      "name": "kontakt-DqxNXKKO.js",
+      "bytes": 75,
+      "gzip": 87
+    },
+    {
+      "name": "maja-BaQiCrqW.js",
+      "bytes": 75,
+      "gzip": 90
+    },
+    {
+      "name": "routes-B7E3Np3B.js",
+      "bytes": 75,
+      "gzip": 90
+    },
+    {
+      "name": "siseviimistlus-CeFdk39P.js",
+      "bytes": 75,
+      "gzip": 90
+    },
+    {
+      "name": "styles-C4E4SiOz.css",
+      "bytes": 17403,
+      "gzip": 5133
+    },
+    {
+      "name": "tehtud-tood-CRbVY-qT.js",
+      "bytes": 1396,
+      "gzip": 728
+    },
+    {
+      "name": "valitood-BqIGFTW8.js",
+      "bytes": 75,
+      "gzip": 90
+    }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "rate": 1,
+      "load": {
+        "lcp": 136,
+        "cls": 0,
+        "longTasks": [],
+        "ttfb": 18.300000000046566,
+        "loadEvent": 131,
+        "fcp": 136,
+        "resources": [
+          {
+            "path": "/",
+            "bytes": 17472,
+            "finishMs": 19
+          },
+          {
+            "path": "/logo.png",
+            "bytes": 20214,
+            "finishMs": 43
+          },
+          {
+            "path": "/make-media/make-exterior-spatial-small.webp",
+            "bytes": 118302,
+            "finishMs": 47
+          },
+          {
+            "path": "/make-media/make-sky-extension.webp",
+            "bytes": 22380,
+            "finishMs": 48
+          },
+          {
+            "path": "/assets/styles-C4E4SiOz.css",
+            "bytes": 17403,
+            "finishMs": 46
+          },
+          {
+            "path": "/assets/index-D0t94hg0.js",
+            "bytes": 387276,
+            "finishMs": 49
+          },
+          {
+            "path": "/assets/routes-B7E3Np3B.js",
+            "bytes": 75,
+            "finishMs": 48
+          },
+          {
+            "path": "/assets/Editorial-UzBVT3bh.js",
+            "bytes": 3710,
+            "finishMs": 48
+          },
+          {
+            "path": "/assets/archivo-latin-wght-normal-E0tuGl4L.woff2",
+            "bytes": 34928,
+            "finishMs": 78
+          },
+          {
+            "path": "/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+            "bytes": 14648,
+            "finishMs": 79
+          }
+        ]
+      },
+      "initial": {
+        "taskMs": 152.32,
+        "scriptMs": 51.27,
+        "layoutMs": 42.4,
+        "styleMs": 13.79,
+        "layouts": 6,
+        "recalculations": 5,
+        "heapMiB": 4.45
+      },
+      "door": {
+        "taskMs": 189.04,
+        "scriptMs": 57.36,
+        "layoutMs": 4.47,
+        "styleMs": 30.65,
+        "layouts": 5,
+        "recalculations": 71,
+        "heapMiB": 5.56
+      },
+      "frames": {
+        "count": 78,
+        "median": 16.699999999999818,
+        "p95": 33.30000000000018,
+        "max": 66.69999999999982,
+        "over33ms": 3
+      },
+      "idle2500ms": {
+        "taskMs": 1.95,
+        "scriptMs": 0,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layouts": 0,
+        "recalculations": 0,
+        "heapMiB": 5.54
+      },
+      "activeAnimations": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "rate": 1,
+      "load": {
+        "lcp": 136,
+        "cls": 0.007524104142189026,
+        "longTasks": [],
+        "ttfb": 9.800000000046566,
+        "loadEvent": 89.5,
+        "fcp": 136,
+        "resources": [
+          {
+            "path": "/",
+            "bytes": 17472,
+            "finishMs": 12
+          },
+          {
+            "path": "/logo.png",
+            "bytes": 20214,
+            "finishMs": 28
+          },
+          {
+            "path": "/make-media/make-exterior-spatial.webp",
+            "bytes": 456038,
+            "finishMs": 34
+          },
+          {
+            "path": "/assets/styles-C4E4SiOz.css",
+            "bytes": 17403,
+            "finishMs": 28
+          },
+          {
+            "path": "/make-media/make-sky-extension.webp",
+            "bytes": 22380,
+            "finishMs": 29
+          },
+          {
+            "path": "/assets/routes-B7E3Np3B.js",
+            "bytes": 75,
+            "finishMs": 30
+          },
+          {
+            "path": "/assets/Editorial-UzBVT3bh.js",
+            "bytes": 3710,
+            "finishMs": 38
+          },
+          {
+            "path": "/assets/index-D0t94hg0.js",
+            "bytes": 387276,
+            "finishMs": 32
+          },
+          {
+            "path": "/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+            "bytes": 14648,
+            "finishMs": 70
+          },
+          {
+            "path": "/assets/archivo-latin-wght-normal-E0tuGl4L.woff2",
+            "bytes": 34928,
+            "finishMs": 71
+          }
+        ]
+      },
+      "initial": {
+        "taskMs": 142,
+        "scriptMs": 49.3,
+        "layoutMs": 15.52,
+        "styleMs": 11.66,
+        "layouts": 3,
+        "recalculations": 5,
+        "heapMiB": 4.25
+      },
+      "door": {
+        "taskMs": 178.56,
+        "scriptMs": 71.24,
+        "layoutMs": 3.2,
+        "styleMs": 27.87,
+        "layouts": 8,
+        "recalculations": 125,
+        "heapMiB": 6.34
+      },
+      "frames": {
+        "count": 81,
+        "median": 16.699999999999818,
+        "p95": 33.19999999999982,
+        "max": 50.100000000000364,
+        "over33ms": 2
+      },
+      "idle2500ms": {
+        "taskMs": 1.87,
+        "scriptMs": 0,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layouts": 0,
+        "recalculations": 0,
+        "heapMiB": 6.1
+      },
+      "activeAnimations": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "rate": 4,
+      "load": {
+        "lcp": 180,
+        "cls": 0,
+        "longTasks": [
+          86
+        ],
+        "ttfb": 9.899999999906868,
+        "loadEvent": 271.0999999998603,
+        "fcp": 180,
+        "resources": [
+          {
+            "path": "/",
+            "bytes": 17472,
+            "finishMs": 10
+          },
+          {
+            "path": "/logo.png",
+            "bytes": 20214,
+            "finishMs": 51
+          },
+          {
+            "path": "/make-media/make-exterior-spatial-small.webp",
+            "bytes": 118302,
+            "finishMs": 59
+          },
+          {
+            "path": "/assets/styles-C4E4SiOz.css",
+            "bytes": 17403,
+            "finishMs": 54
+          },
+          {
+            "path": "/make-media/make-sky-extension.webp",
+            "bytes": 22380,
+            "finishMs": 61
+          },
+          {
+            "path": "/assets/index-D0t94hg0.js",
+            "bytes": 387276,
+            "finishMs": 66
+          },
+          {
+            "path": "/assets/routes-B7E3Np3B.js",
+            "bytes": 75,
+            "finishMs": 61
+          },
+          {
+            "path": "/assets/Editorial-UzBVT3bh.js",
+            "bytes": 3710,
+            "finishMs": 67
+          },
+          {
+            "path": "/assets/archivo-latin-wght-normal-E0tuGl4L.woff2",
+            "bytes": 34928,
+            "finishMs": 153
+          },
+          {
+            "path": "/assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2",
+            "bytes": 14648,
+            "finishMs": 153
+          }
+        ]
+      },
+      "initial": {
+        "taskMs": 555.31,
+        "scriptMs": 217.53,
+        "layoutMs": 46.04,
+        "styleMs": 30.8,
+        "layouts": 5,
+        "recalculations": 5,
+        "heapMiB": 4.46
+      },
+      "door": {
+        "taskMs": 553.78,
+        "scriptMs": 167.41,
+        "layoutMs": 10.03,
+        "styleMs": 110.9,
+        "layouts": 6,
+        "recalculations": 68,
+        "heapMiB": 5.55
+      },
+      "frames": {
+        "count": 72,
+        "median": 16.699999999999818,
+        "p95": 33.299999999999955,
+        "max": 150,
+        "over33ms": 3
+      },
+      "idle2500ms": {
+        "taskMs": 8.49,
+        "scriptMs": 0,
+        "layoutMs": 0,
+        "styleMs": 0,
+        "layouts": 0,
+        "recalculations": 0,
+        "heapMiB": 5.31
+      },
+      "activeAnimations": 0
+    }
+  ],
+  "chromium": "160.0.8195.19"
+}
